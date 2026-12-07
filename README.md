@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pavan Sai Polaboina — Developer & Data Analytics Portfolio
 
-## Getting Started
+A modern, responsive personal developer portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**, designed for dark-mode clarity with a light-mode toggle and seamless Vercel deployment.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Dark Mode Default + Theme Toggle**: Zero-flash theme switching persisted in `localStorage`.
+- **Responsive Sticky Navigation**: Desktop nav with active section highlighting, theme toggle, resume download, and accessible mobile menu.
+- **Hero & Developer Profile Card**: Animated interest highlights, primary CTAs (`View My Projects`, `Download Resume`), and social links.
+- **About, Skills & Projects**: Honest skill categorization, downloadable PDF resume, project thumbnails, verified GitHub/Live Demo links, and an accessible `View Details` modal.
+- **Experience & Education**: Internship timeline, academic history, and clearly labeled Cisco course completion certificates.
+- **Serverless Contact Form**: Client-side validation, loading/success/error states, optional Resend or Webhook delivery via Next.js Route Handler (`/api/contact`), and automatic `mailto:` fallback when server keys are not configured.
+- **SEO & Accessibility**: Custom SVG favicon, dynamic Open Graph image (`/opengraph-image`), custom 404 page, smooth scrolling, and Back-to-Top button.
+
+## Project Structure
+
+```text
+├── public/
+│   ├── images/projects/        # Project SVG thumbnails
+│   └── resume/                 # Downloadable PDF resume
+├── src/
+│   ├── app/
+│   │   ├── api/contact/route.ts # Vercel-compatible serverless contact handler
+│   │   ├── globals.css          # Theme tokens & utility classes
+│   │   ├── icon.svg             # Custom favicon
+│   │   ├── layout.tsx           # Root layout, SEO metadata, anti-FOUC script
+│   │   ├── not-found.tsx        # Custom 404 page
+│   │   ├── opengraph-image.tsx  # Dynamic Open Graph preview image
+│   │   └── page.tsx             # Main portfolio page
+│   ├── components/              # Modular UI & section components
+│   └── data/
+│       └── portfolio.ts         # Centralized portfolio data
+├── .env.example
+├── next.config.ts
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Installation & Local Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Configure environment variables (optional)**
+   Copy `.env.example` to `.env.local` if you want to customize the email address or enable Resend email delivery:
+   ```bash
+   cp .env.example .env.local
+   ```
 
-## Learn More
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+4. **Run lint & production build checks**
+   ```bash
+   npm run lint
+   npm run build
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Uploading to GitHub
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+git add .
+git commit -m "Build developer portfolio with Next.js, TypeScript, and Tailwind CSS"
+git branch -M main
+git remote add origin https://github.com/PAVAN3002/<your-repo-name>.git
+git push -u origin main
+```
 
-## Deploy on Vercel
+## Deploying to Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push your repository to GitHub (steps above).
+2. Go to [vercel.com](https://vercel.com) and sign in with GitHub.
+3. Click **Add New... → Project** and import your portfolio repository.
+4. Leave the framework preset as **Next.js** (default build command: `npm run build`).
+5. Under **Environment Variables**, optionally add:
+   - `NEXT_PUBLIC_CONTACT_EMAIL` (e.g., `pavansaipolaboina@gmail.com`)
+   - `NEXT_PUBLIC_SITE_URL` (your deployed `https://...vercel.app` URL)
+   - `RESEND_API_KEY` and `CONTACT_TO_EMAIL` (optional, for automated contact form emails)
+6. Click **Deploy**. Vercel will build and host the portfolio automatically on every push to `main`.

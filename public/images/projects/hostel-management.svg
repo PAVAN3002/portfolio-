@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1E"/>
+      <stop offset="100%" stop-color="#111936"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg1)"/>
+  <circle cx="690" cy="70" r="140" fill="#7C3AED" fill-opacity="0.14"/>
+  <circle cx="120" cy="390" r="130" fill="#3B82F6" fill-opacity="0.12"/>
+  <!-- App Window -->
+  <rect x="64" y="48" width="672" height="354" rx="14" fill="#0D1428" stroke="#243154" stroke-width="1.5"/>
+  <rect x="64" y="48" width="672" height="36" rx="14" fill="#131D3A"/>
+  <circle cx="88" cy="66" r="5" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="106" cy="66" r="5" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="124" cy="66" r="5" fill="#10B981" fill-opacity="0.8"/>
+  <rect x="260" y="58" width="280" height="16" rx="8" fill="#1D2A4D"/>
+  <!-- Sidebar -->
+  <rect x="80" y="100" width="136" height="284" rx="10" fill="#111A33" stroke="#1E2B4E"/>
+  <rect x="96" y="118" width="104" height="26" rx="6" fill="url(#acc1)"/>
+  <rect x="96" y="158" width="88" height="10" rx="5" fill="#2A3A63"/>
+  <rect x="96" y="182" width="96" height="10" rx="5" fill="#233156"/>
+  <rect x="96" y="206" width="76" height="10" rx="5" fill="#233156"/>
+  <rect x="96" y="230" width="92" height="10" rx="5" fill="#233156"/>
+  <rect x="96" y="338" width="104" height="28" rx="6" fill="#162242" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <!-- Role Cards -->
+  <rect x="234" y="100" width="152" height="80" rx="10" fill="#131D3A" stroke="#27355E"/>
+  <rect x="248" y="114" width="54" height="16" rx="8" fill="#7C3AED" fill-opacity="0.25"/>
+  <text x="256" y="125" fill="#C4B5FD" font-family="system-ui, sans-serif" font-size="9" font-weight="600">ADMIN</text>
+  <rect x="248" y="142" width="96" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="248" y="159" width="68" height="8" rx="4" fill="#64748B"/>
+
+  <rect x="402" y="100" width="152" height="80" rx="10" fill="#131D3A" stroke="#27355E"/>
+  <rect x="416" y="114" width="64" height="16" rx="8" fill="#3B82F6" fill-opacity="0.25"/>
+  <text x="424" y="125" fill="#93C5FD" font-family="system-ui, sans-serif" font-size="9" font-weight="600">STUDENT</text>
+  <rect x="416" y="142" width="104" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="416" y="159" width="74" height="8" rx="4" fill="#64748B"/>
+
+  <rect x="570" y="100" width="150" height="80" rx="10" fill="#131D3A" stroke="#27355E"/>
+  <rect x="584" y="114" width="72" height="16" rx="8" fill="#10B981" fill-opacity="0.22"/>
+  <text x="592" y="125" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="9" font-weight="600">PRINCIPAL</text>
+  <rect x="584" y="142" width="94" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="584" y="159" width="62" height="8" rx="4" fill="#64748B"/>
+
+  <!-- Table Panel -->
+  <rect x="234" y="196" width="486" height="188" rx="10" fill="#111A33" stroke="#1E2B4E"/>
+  <rect x="252" y="214" width="150" height="12" rx="6" fill="#CBD5E1" fill-opacity="0.85"/>
+  <rect x="564" y="210" width="66" height="22" rx="6" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="580" y="224" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="9" font-weight="600">EXCEL</text>
+  <rect x="638" y="210" width="64" height="22" rx="6" fill="#EF4444" fill-opacity="0.2" stroke="#EF4444" stroke-opacity="0.4"/>
+  <text x="658" y="224" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="9" font-weight="600">PDF</text>
+  <!-- Rows -->
+  <line x1="252" y1="248" x2="702" y2="248" stroke="#1F2D52"/>
+  <rect x="252" y="262" width="120" height="9" rx="4.5" fill="#475569"/>
+  <rect x="410" y="262" width="84" height="9" rx="4.5" fill="#3B82F6" fill-opacity="0.7"/>
+  <rect x="550" y="260" width="64" height="14" rx="7" fill="#10B981" fill-opacity="0.2"/>
+  <line x1="252" y1="286" x2="702" y2="286" stroke="#1A2647"/>
+  <rect x="252" y="300" width="140" height="9" rx="4.5" fill="#475569"/>
+  <rect x="410" y="300" width="70" height="9" rx="4.5" fill="#7C3AED" fill-opacity="0.7"/>
+  <rect x="550" y="298" width="64" height="14" rx="7" fill="#F59E0B" fill-opacity="0.2"/>
+  <line x1="252" y1="324" x2="702" y2="324" stroke="#1A2647"/>
+  <rect x="252" y="338" width="110" height="9" rx="4.5" fill="#475569"/>
+  <rect x="410" y="338" width="94" height="9" rx="4.5" fill="#3B82F6" fill-opacity="0.7"/>
+  <rect x="550" y="336" width="64" height="14" rx="7" fill="#10B981" fill-opacity="0.2"/>
+</svg>
